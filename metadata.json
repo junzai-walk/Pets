@@ -1,0 +1,8 @@
+
+{
+  "name": "PawAdopt - 萌宠领养",
+  "description": "一个优雅的宠物领养平台，连接流浪的小生命与温暖的家。包含探索、收藏、即时消息、个人中心及领养申请流程。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
